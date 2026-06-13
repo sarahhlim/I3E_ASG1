@@ -125,3 +125,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99d9828c618290f4d94a177c526322f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  chimeSound: {fileID: 8300000, guid: a5efaee8666c21a47859a6f55d8411df, type: 3}

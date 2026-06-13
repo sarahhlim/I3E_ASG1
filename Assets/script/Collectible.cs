@@ -1,13 +1,21 @@
 using UnityEngine;
 public class Collectible : MonoBehaviour
 {
+    [Header("Audio")]
+    [Tooltip("The chime sound to play when collected.")]
+    public AudioClip chimeSound;
+
     void OnTriggerEnter(Collider other)
     {
-        // Check if it's the player touching it
         if (other.CompareTag("Player"))
         {
             ScoreManager.Instance?.AddPoint();
-            gameObject.SetActive(false); // hide it after collecting
+
+            // Play the chime sound at the collectible's position before hiding it
+            if (chimeSound != null)
+                AudioSource.PlayClipAtPoint(chimeSound, transform.position);
+
+            gameObject.SetActive(false);
         }
     }
 }

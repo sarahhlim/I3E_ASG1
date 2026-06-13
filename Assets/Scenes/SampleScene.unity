@@ -5425,6 +5425,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyPickup
   pickupDistance: 2
+  pickupSound: {fileID: 8300000, guid: aec252394b9f0494193130c139283146, type: 3}
 --- !u!1 &265783097
 GameObject:
   m_ObjectHideFlags: 0
